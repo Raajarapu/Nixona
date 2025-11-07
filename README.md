@@ -117,3 +117,19 @@ Then open any notebook and run cells sequentially.
 
 ---
 
+# ==============================================================
+# Project Author Information
+# --------------------------------------------------------------
+# Name      : Raajarapu Suswin
+# Phone No. : +91 9701015975
+# Email     : laddususwin438@gmail.com
+# LinkedIn  : www.linkedin.com/in/raajarapu-suswin
+# --------------------------------------------------------------
+# Description: This project is part of the Data Science portfolio
+#              demonstrating end-to-end implementation of various
+#              machine learning and data analytics techniques.
+# ==============================================================
+
+---
+
+
